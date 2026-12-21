@@ -1,5 +1,24 @@
 ## Organizations
 
+### [JELOS](https://github.com/JustEnoughLinuxOS)
+Just Enough Linux Operating System
+
+| Project | Description | Language |
+|---------|-------------|----------|
+| [distribution *(archived)*](https://github.com/JustEnoughLinuxOS/distribution) | Home of the JELOS Linux distribution. | Makefile |
+| [rk3566-x55-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3566-x55-kernel) | Rockchip BSP kernel for PowKiddy x55 | C |
+| [emulationstation *(archived)*](https://github.com/JustEnoughLinuxOS/emulationstation) | A custom fork of EmulationStation | C++ |
+| [rk356x-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk356x-kernel) | Rockchip BSP kernel | C |
+| [rk356x-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk356x-uboot) | Rockchip U-Boot | C |
+| [libmali *(archived)*](https://github.com/JustEnoughLinuxOS/libmali) | A fork of libmali | C |
+| [generaluser-gs *(archived)*](https://github.com/JustEnoughLinuxOS/generaluser-gs) | A GM and GS compatible SoundFont bank for composing, playing MIDI files, and retro gaming. | TeX |
+| [rk3399-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3399-uboot) | A fork of the Rockchip Linux u-boot project. | C |
+| [rk3566-x55-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3566-x55-uboot) | Rockchip BSP U-Boot for Powkiddy x55 | C |
+| [rk3326-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3326-uboot) |  | C |
+| [rk3326-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3326-kernel) |  | C |
+| [rk3399-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3399-kernel) | A fork of mrfixit2001's Rockchip kernel | C |
+| [sdm845-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/sdm845-kernel) | A fork of Ayn's kernel for the Odin | C |
+
 ### [Synthetic Autonomic Mind](https://github.com/SyntheticAutonomicMind)
 Privacy-first AI tools. Free, open source, and built to work the way you do.
 
@@ -43,7 +62,7 @@ Privacy-first AI tools. Free, open source, and built to work the way you do.
 
 | Project | Description | Language |
 |---------|-------------|----------|
-| [gufo](https://github.com/fewtarius/gufo) | Gufo fork that adds support for Laguna S, Qwen 3.6 35B A3B, and the Radeon 780M APU. | C++ |
+| [gufo](https://github.com/fewtarius/gufo) | Gufo fork that adds support for Laguna S, Qwen 3.6 35B A3B, NemoChonk Nano, and the Radeon 780M APU. | C++ |
 | [Usurper](https://github.com/fewtarius/Usurper) | 32 and 64bit ports of Usurper BBS door game version 0.20e | Pascal |
 | [SimpleDeckyTDP](https://github.com/fewtarius/SimpleDeckyTDP) | (Formerly Simple) TDP plugin for alternative AMD PC handhelds | TypeScript |
 | [wiki](https://github.com/fewtarius/wiki) | SteamFork documentation source repository. |  |
@@ -69,22 +88,3 @@ Privacy-first AI tools. Free, open source, and built to work the way you do.
 | [SetupStreamingServices *(archived)*](https://github.com/SteamFork/SetupStreamingServices) | A simple utility to add common streaming services to Steam. | Shell |
 | [SteamForkTools *(archived)*](https://github.com/SteamFork/SteamForkTools) | A simple installation helper. | Shell |
 | [steamfork-keyring *(archived)*](https://github.com/SteamFork/steamfork-keyring) | Package and repository keyring | Python |
-
-### [JELOS](https://github.com/JustEnoughLinuxOS) *(archived 2024)*
-Just Enough Linux Operating System
-
-| Project | Description | Language |
-|---------|-------------|----------|
-| [distribution *(archived)*](https://github.com/JustEnoughLinuxOS/distribution) | Home of the JELOS Linux distribution. | Makefile |
-| [rk3566-x55-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3566-x55-kernel) | Rockchip BSP kernel for PowKiddy x55 | C |
-| [emulationstation *(archived)*](https://github.com/JustEnoughLinuxOS/emulationstation) | A custom fork of EmulationStation | C++ |
-| [rk356x-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk356x-kernel) | Rockchip BSP kernel | C |
-| [rk356x-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk356x-uboot) | Rockchip U-Boot | C |
-| [libmali *(archived)*](https://github.com/JustEnoughLinuxOS/libmali) | A fork of libmali | C |
-| [generaluser-gs *(archived)*](https://github.com/JustEnoughLinuxOS/generaluser-gs) | A GM and GS compatible SoundFont bank for composing, playing MIDI files, and retro gaming. | TeX |
-| [rk3399-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3399-uboot) | A fork of the Rockchip Linux u-boot project. | C |
-| [rk3566-x55-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3566-x55-uboot) | Rockchip BSP U-Boot for Powkiddy x55 | C |
-| [rk3326-uboot *(archived)*](https://github.com/JustEnoughLinuxOS/rk3326-uboot) |  | C |
-| [rk3326-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3326-kernel) |  | C |
-| [rk3399-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/rk3399-kernel) | A fork of mrfixit2001's Rockchip kernel | C |
-| [sdm845-kernel *(archived)*](https://github.com/JustEnoughLinuxOS/sdm845-kernel) | A fork of Ayn's kernel for the Odin | C |
